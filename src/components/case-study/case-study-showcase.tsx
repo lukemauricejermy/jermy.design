@@ -80,8 +80,9 @@ function Canvas({ item }: { item: Showcase }) {
           })}
         </div>
       ) : (
-        <div className="relative aspect-[4/3]">
-          <Browser image={item.screen} className="absolute left-[8cqw] top-[9cqw] w-[96cqw]" />
+        // A wide one shows the whole window; a half-width one runs off the right.
+        <div className={cn("relative", item.wide ? "aspect-[16/9]" : "aspect-[4/3]")}>
+          <Browser image={item.screen} className={item.wide ? "absolute left-[8cqw] top-[6cqw] w-[84cqw]" : "absolute left-[8cqw] top-[9cqw] w-[96cqw]"} />
           {item.float && (
             <div className="absolute -bottom-[2cqw] right-[4cqw] w-[54cqw] overflow-hidden rounded-[1.6cqw] shadow-[0_3cqw_6cqw_-1cqw_rgb(0_0_0/0.35)]">
               <Screen image={item.float} />

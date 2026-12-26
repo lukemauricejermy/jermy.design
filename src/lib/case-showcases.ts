@@ -102,27 +102,67 @@ export const CASE_SHOWCASES: Record<string, Record<string, Showcase[]>> = {
         "kind": "phones",
         "label": "Plocka setup",
         "wide": true,
-        "bg": "#009353",
+        "bg": "#D9D3FD",
         "screens": [
           {
-            "url": "/images/cases/plocka-v1/screens/soil-v3.webp",
-            "alt": "The soil read for a spot in Malax: clay loam, acidic, pH 5.2",
-            "width": 1170,
-            "height": 2532
+            "url": "/images/cases/plocka-v2/screens/setup-soil.webp",
+            "alt": "Where's the exact spot: Vaasa, clay loam, acidic, pH 5.3",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/plan-v3.webp",
-            "alt": "Your plan: six beds and eleven crops laid out, with why it's laid out like this",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/setup-plan.webp",
+            "alt": "What's going where: each crop given a bed, with the reason",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/crops-v3.webp",
-            "alt": "Good picks for your soil: strawberry is easy here, tomato a little trickier",
-            "width": 1170,
-            "height": 2532
+            "url": "/images/cases/plocka-v2/screens/plan-bed.webp",
+            "alt": "The greenhouse up close: its soil, its sun, what grew there before and what's in it now",
+            "width": 900,
+            "height": 1948
           }
         ]
+      }
+    ],
+    "Grow: everything at a glance": [
+      {
+        "kind": "phones",
+        "label": "Plocka Grow",
+        "wide": true,
+        "bg": "#F7EBE8",
+        "screens": [
+          {
+            "url": "/images/cases/plocka-v2/screens/grow-quiet.webp",
+            "alt": "A quiet week: take it easy, and what's coming up next",
+            "width": 900,
+            "height": 1948
+          },
+          {
+            "url": "/images/cases/plocka-v2/screens/grow.webp",
+            "alt": "A busy June week: sort out your sowing, 12 jobs, 4 overdue",
+            "width": 900,
+            "height": 1948
+          },
+          {
+            "url": "/images/cases/plocka-v2/screens/grow-frost.webp",
+            "alt": "A frost warning above the week: cover anything tender",
+            "width": 900,
+            "height": 1948
+          }
+        ]
+      },
+      {
+        "kind": "browser",
+        "label": "Plocka Grow on desktop",
+        "wide": true,
+        "bg": "#574AE2",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/desk-grow.webp",
+          "alt": "Grow on a desktop: the garden stays put on the left, the week scrolls beside it",
+          "width": 2000,
+          "height": 1250
+        }
       }
     ],
     "Tasks you can actually follow": [
@@ -130,153 +170,115 @@ export const CASE_SHOWCASES: Record<string, Record<string, Showcase[]>> = {
         "kind": "phones",
         "label": "Plocka tasks",
         "wide": true,
-        "bg": "#FEF8E8",
+        "bg": "#E9D8F9",
         "screens": [
           {
-            "url": "/images/cases/plocka-v1/screens/tasks-list-v3.webp",
-            "alt": "Tasks: overdue first, then your ground, with jobs waiting for the snow to go",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/grow-stacks.webp",
+            "alt": "This week on Grow: stacks of jobs that make sense together",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/task-drawer-v3.webp",
-            "alt": "A task opened: spread compost on the bed, what you need and how to do it in steps",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/task-open.webp",
+            "alt": "Sow carrots, opened: when, how long, the tools and the first step",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/grow-tasks-v3.webp",
-            "alt": "This week's tasks on Grow, under the conditions",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/tasks.webp",
+            "alt": "Tasks: the sowing stack opened out, with a card for each job",
+            "width": 900,
+            "height": 1948
           }
         ]
-      },
-      {
-        "kind": "browser",
-        "label": "Plocka task review",
-        "bg": "#009353",
-        "screen": {
-          "url": "/images/cases/plocka-v1/screens/debug-steps-v3.webp",
-          "alt": "The task review page: every step picture, marked good or redo",
-          "width": 1600,
-          "height": 1075
-        }
-      },
-      {
-        "kind": "browser",
-        "label": "Plocka task timeline",
-        "bg": "#051409",
-        "screen": {
-          "url": "/images/cases/plocka-v1/screens/debug-tasks-v3.webp",
-          "alt": "The task timeline for a growing year, with frost dates and what each job waits for",
-          "width": 1600,
-          "height": 1075
-        }
       }
     ],
-    "Grow: everything at a glance": [
+    "Plan: a year that keeps going": [
       {
-        "kind": "phones",
-        "label": "Plocka Grow setup",
+        "kind": "browser",
+        "label": "Plocka Plan on desktop",
         "wide": true,
-        "bg": "#024424",
-        "screens": [
-          {
-            "url": "/images/cases/plocka-v1/screens/setup-new-v3.webp",
-            "alt": "Getting started: the growing space is set up, next is turning on tasks",
-            "width": 750,
-            "height": 1624
-          },
-          {
-            "url": "/images/cases/plocka-v1/screens/setup-signedin-v3.webp",
-            "alt": "Getting started: tasks on, last step is telling Plocka where you're at",
-            "width": 750,
-            "height": 1624
-          },
-          {
-            "url": "/images/cases/plocka-v1/screens/setup-week-v3.webp",
-            "alt": "Set up: the week's headline, things to sort and where you are in the season",
-            "width": 750,
-            "height": 1624
-          }
-        ]
+        "bg": "#D9D3FD",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/desk-plan.webp",
+          "alt": "Plan on a desktop: every crop from planting to harvest, with planning for 2028 waiting in the autumn",
+          "width": 2000,
+          "height": 1250
+        }
       },
       {
         "kind": "phones",
-        "label": "Plocka Grow weather",
+        "label": "Plocka Plan",
         "wide": true,
-        "bg": "#FEF8E8",
+        "bg": "#574AE2",
         "screens": [
           {
-            "url": "/images/cases/plocka-v1/screens/grow-snow-v3.webp",
-            "alt": "Grow on a snowy day, the garden under snow",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/plan.webp",
+            "alt": "Plan on a phone: June, with today marked down every bed",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/grow-frost-v3.webp",
-            "alt": "A cloudy day with a frost warning: cover anything tender",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/plan-month.webp",
+            "alt": "June's six jobs, from training cucumbers to picking peas",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/grow-storm-v3.webp",
-            "alt": "Grow at night in a thunderstorm",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/setup-crops.webp",
+            "alt": "Choosing crops: good picks for your climate and your soil",
+            "width": 900,
+            "height": 1948
           }
         ]
+      }
+    ],
+    "A design system that runs the real app": [
+      {
+        "kind": "browser",
+        "label": "Plocka design system: colour",
+        "bg": "#574AE2",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/ds-colour.webp",
+          "alt": "The colour page: every role with its light and dark value",
+          "width": 2000,
+          "height": 1344
+        }
+      },
+      {
+        "kind": "browser",
+        "label": "Plocka design system: imagery",
+        "bg": "#E9D8F9",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/ds-imagery.webp",
+          "alt": "The imagery page: one picture for each crop",
+          "width": 2000,
+          "height": 1344
+        }
       },
       {
         "kind": "phones",
-        "label": "Plocka Grow weeks",
+        "label": "Plocka dark theme",
         "wide": true,
-        "bg": "#009353",
+        "bg": "#2C183B",
         "screens": [
           {
-            "url": "/images/cases/plocka-v1/screens/grow-quiet-v3.webp",
-            "alt": "A quiet week in the beds",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/dark-task.webp",
+            "alt": "Dark theme: a task opened",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/grow-sowing-v3.webp",
-            "alt": "Sowing season: this week is all about sourcing seeds, plants and kit",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/dark-grow.webp",
+            "alt": "Dark theme: a frosty night on Grow",
+            "width": 900,
+            "height": 1948
           },
           {
-            "url": "/images/cases/plocka-v1/screens/grow-tasks-v3.webp",
-            "alt": "This week's tasks, with conditions above: soil too cold to sow, frost tonight",
-            "width": 750,
-            "height": 1624
-          }
-        ]
-      },
-      {
-        "kind": "phones",
-        "label": "Plocka Grow dark",
-        "wide": true,
-        "bg": "#051409",
-        "screens": [
-          {
-            "url": "/images/cases/plocka-v1/screens/dark-snow-v4.webp",
-            "alt": "Dark theme: snowing at night",
-            "width": 750,
-            "height": 1624
-          },
-          {
-            "url": "/images/cases/plocka-v1/screens/dark-quiet-v3.webp",
-            "alt": "Dark theme: a quiet week in the beds",
-            "width": 750,
-            "height": 1624
-          },
-          {
-            "url": "/images/cases/plocka-v1/screens/dark-tasks-v3.webp",
-            "alt": "Dark theme: conditions and this week's tasks",
-            "width": 750,
-            "height": 1624
+            "url": "/images/cases/plocka-v2/screens/dark-plan.webp",
+            "alt": "Dark theme: Plan",
+            "width": 900,
+            "height": 1948
           }
         ]
       }

@@ -4,6 +4,7 @@ import { byNewest } from "@/lib/case-order";
 import Image from "next/image";
 import { H2, Lead } from "@/components/ui/typography";
 import { Badge } from "@/components/ui/badge";
+import { PlockaComponents } from "@/components/case-study/plocka-components";
 import { DealIn, FadeUp, TextReveal } from "@/components/animations";
 import {
   animationDurations,
@@ -298,56 +299,30 @@ function ElsewhereArt() {
   );
 }
 
-/**
- * Plocka: the Grow screen with real components from the app in straight
- * columns either side, like the hero without the wordmark. The phone runs off
- * the bottom of the tile.
- */
-type PlockaTileFloat = { src: string; w: number; h: number; r: number; ring?: { colour: string; px: number } };
-const PLOCKA_TILE_LEFT: PlockaTileFloat[] = [
-  { src: "tile-soil-v3", w: 496, h: 298, r: 70 },
-  { src: "tile-frost-v3", w: 496, h: 298, r: 70 },
-];
-const PLOCKA_TILE_RIGHT: PlockaTileFloat[] = [
-  { src: "tile-daylight-v3", w: 496, h: 298, r: 70 },
-  { src: "card-tomato-v5", w: 522, h: 762, r: 61, ring: { colour: "#03A14A", px: 9 } },
-];
-
+/** Plocka: the case hero in miniature, without the wordmark. */
 function PlockaArt() {
-  const dir = "/images/cases/plocka-v1";
-  const column = (items: typeof PLOCKA_TILE_LEFT, side: "left" | "right") => (
+  const column = (side: "left" | "right") => (
     <div
-      className="absolute top-[22%] flex w-[22cqw] flex-col gap-[1.6cqw]"
-      style={{ [side === "left" ? "right" : "left"]: "calc(50% + 16cqw)" }}
+      className="absolute top-[24%] flex flex-col gap-[1.4cqw]"
+      style={{ [side === "left" ? "right" : "left"]: "calc(50% + 17.5cqw)" }}
     >
-      {items.map((f) => (
-        <div
-          key={f.src}
-          className="overflow-hidden shadow-[0_1.6cqw_3.2cqw_-1.2cqw_rgb(0_20_9/0.45)]"
-          style={{
-            borderRadius: `calc(22cqw * ${((f.r + (f.ring?.px ?? 0)) / f.w).toFixed(4)})`,
-            border: f.ring ? `calc(22cqw * ${(f.ring.px / f.w).toFixed(4)}) solid ${f.ring.colour}` : undefined,
-          }}
-        >
-          <Image src={`${dir}/components/${f.src}.webp`} alt="" width={f.w} height={f.h} sizes="15vw" className="block h-auto w-full" />
-        </div>
-      ))}
+      <PlockaComponents side={side} width="27cqw" gap="1.2cqw" sizes="(min-width: 640px) 15vw, 30vw" />
     </div>
   );
   return (
     <div className="absolute inset-0 transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-      <div className="absolute top-[10%] left-1/2 w-[30cqw] -translate-x-1/2 rounded-[3.4cqw] bg-neutral-950 p-[0.6cqw] shadow-[0_2cqw_5cqw_-1.5cqw_rgb(0_20_9/0.5)]">
+      <div className="absolute top-[10%] left-1/2 w-[31cqw] -translate-x-1/2 rounded-[4cqw] bg-neutral-950 p-[0.6cqw] shadow-[0_2cqw_5cqw_-1.5cqw_rgb(25_14_85/0.6)]">
         <Image
-          src={`${dir}/screens/grow-cloudy-v3.webp`}
+          src="/images/cases/plocka-v2/screens/grow.webp"
           alt=""
-          width={750}
-          height={1624}
+          width={900}
+          height={1948}
           sizes="(min-width: 640px) 20vw, 40vw"
-          className="block h-auto w-full rounded-[2.8cqw]"
+          className="block h-auto w-full rounded-[3.4cqw]"
         />
       </div>
-      {column(PLOCKA_TILE_LEFT, "left")}
-      {column(PLOCKA_TILE_RIGHT, "right")}
+      {column("left")}
+      {column("right")}
     </div>
   );
 }

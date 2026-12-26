@@ -44,14 +44,15 @@ export default async function CaseStudyDraftPage({
     query: CASE_STUDY_QUERY,
     variables: { slug },
   });
-  // A case that isn't in Dato yet takes its hero from the draft file.
+  // A case that isn't in Dato yet takes its hero from the draft file. A colour
+  // in the draft always wins, so a new one can be reviewed before it's in Dato.
   if (!caseStudy && !draft.hero) notFound();
   const heroImage = draft.hero?.imagery
     ? { url: draft.hero.imagery.url, alt: draft.hero.imagery.caption, width: draft.hero.imagery.width, height: draft.hero.imagery.height }
     : null;
   const hero = {
     title: caseStudy?.title ?? draft.title ?? slug,
-    backgroundColour: caseStudy?.heroBackgroundColour?.hex ?? draft.hero?.colour ?? null,
+    backgroundColour: draft.hero?.colour ?? caseStudy?.heroBackgroundColour?.hex ?? null,
     logo: caseStudy?.clientLogo ?? null,
     imagery: caseStudy?.heroImagery ?? heroImage,
     imageryMobile: caseStudy?.heroImageryMobile ?? heroImage,
