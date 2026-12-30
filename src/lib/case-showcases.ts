@@ -282,6 +282,68 @@ export const CASE_SHOWCASES: Record<string, Record<string, Showcase[]>> = {
           }
         ]
       }
+    ],
+    "Debug tools for a designer": [
+      {
+        "kind": "browser",
+        "label": "Plocka journey map",
+        "wide": true,
+        "bg": "#574AE2",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/debug-journey.webp",
+          "alt": "The journey map: the real screens on one canvas, joined by what leads to what",
+          "width": 2400,
+          "height": 1500
+        }
+      },
+      {
+        "kind": "browser",
+        "label": "Plocka drawing workbench",
+        "bg": "#D9D3FD",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/debug-scene.webp",
+          "alt": "The drawing workbench: a garden with every kind of bed, and controls for its view, presets and size",
+          "width": 2000,
+          "height": 1344
+        }
+      },
+      {
+        "kind": "browser",
+        "label": "Plocka how-to review",
+        "bg": "#E9D8F9",
+        "screen": {
+          "url": "/images/cases/plocka-v2/screens/debug-steps.webp",
+          "alt": "The how-to review: four step pictures for sprouting seed potatoes, with Good and Redo under each one",
+          "width": 2000,
+          "height": 1344
+        }
+      },
+      {
+        "kind": "phones",
+        "label": "Plocka debug tools on a phone",
+        "wide": true,
+        "bg": "#F7EBE8",
+        "screens": [
+          {
+            "url": "/images/cases/plocka-v2/screens/debug-checkins.webp",
+            "alt": "Every check-in: tomato flowers, tomato fruit and potato shoots, with when each is due",
+            "width": 900,
+            "height": 1948
+          },
+          {
+            "url": "/images/cases/plocka-v2/screens/debug-menu.webp",
+            "alt": "The debug menu on Grow: weather, light, the week and warnings, all switchable",
+            "width": 900,
+            "height": 1948
+          },
+          {
+            "url": "/images/cases/plocka-v2/screens/debug-growth.webp",
+            "alt": "Tomatoes in eleven real summers: when they flowered, swelled and ripened each year",
+            "width": 900,
+            "height": 1948
+          }
+        ]
+      }
     ]
   },
 };
